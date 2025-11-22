@@ -1,0 +1,6 @@
+2025-11-22T19:39:33.504560 - Préparer la réunion du projet X
+2025-11-22T19:39:34.504932 - Faire la revue de code
+2025-11-22T19:39:35.505480 - Envoyer le rapport hebdomadaire
+2025-11-22T19:40:20.087237 - Préparer la réunion du projet X
+2025-11-22T19:40:21.087878 - Faire la revue de code
+2025-11-22T19:40:22.088300 - Envoyer le rapport hebdomadaire
